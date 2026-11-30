@@ -12,9 +12,9 @@ const en = {
   // Google ("rooms in Kundrakudi", "lodge near Pillayarpatti", "marriage hall Karaikudi").
   seo: {
     suffix: "Raja Valampuri Hall & Rooms, Kundrakudi",
-    homeTitle: "Raja Valampuri – Rooms & Marriage Hall in Kundrakudi, near Karaikudi",
+    homeTitle: "Raja Valampuri Hall & Rooms | Kundrakudi, near Karaikudi & Pillayarpatti",
     homeDescription:
-      "Hotel rooms and a marriage hall in Kundrakudi: 1.8 km from Kundrakudi Murugan temple, 4 km from Pillayarpatti and 7 km from Karaikudi. Stay for temple visits, weddings and family functions. Call or WhatsApp to book.",
+      "Raja Valampuri Hall & Rooms offers hotel rooms and a marriage hall in Kundrakudi, 1.8 km from Kundrakudi Murugan temple, 4 km from Pillayarpatti and 7 km from Karaikudi. Stay for temple visits, weddings and family functions. Call or WhatsApp to book.",
     roomsTitle: "Rooms & Lodge in Kundrakudi near Pillayarpatti, Karaikudi | Raja Valampuri",
     roomsDescription:
       "Comfortable hotel rooms in Kundrakudi, close to Kundrakudi Murugan temple and Pillayarpatti Karpaga Vinayagar temple, 7 km from Karaikudi. Room types, tariff and check-in times.",
@@ -233,9 +233,9 @@ const ta: Dictionary = {
   },
   seo: {
     suffix: "ராஜா வலம்புரி மண்டபம் & அறைகள், குன்றக்குடி",
-    homeTitle: "ராஜா வலம்புரி – குன்றக்குடியில் தங்கும் அறைகள் & திருமண மண்டபம்",
+    homeTitle: "ராஜா வலம்புரி மண்டபம் & அறைகள் | குன்றக்குடி, காரைக்குடி & பிள்ளையார்பட்டி அருகே",
     homeDescription:
-      "குன்றக்குடியில் தங்கும் அறைகள் மற்றும் திருமண மண்டபம்: குன்றக்குடி முருகன் கோயிலிலிருந்து 1.8 கி.மீ, பிள்ளையார்பட்டியிலிருந்து 4 கி.மீ, காரைக்குடியிலிருந்து 7 கி.மீ. கோயில் தரிசனம், திருமணம், குடும்ப விழாக்களுக்கு ஏற்ற இடம். முன்பதிவுக்கு அழைக்கவும் அல்லது WhatsApp செய்யவும்.",
+      "ராஜா வலம்புரி மண்டபம் & அறைகள் — குன்றக்குடியில் தங்கும் அறைகள் மற்றும் திருமண மண்டபம்: குன்றக்குடி முருகன் கோயிலிலிருந்து 1.8 கி.மீ, பிள்ளையார்பட்டியிலிருந்து 4 கி.மீ, காரைக்குடியிலிருந்து 7 கி.மீ. கோயில் தரிசனம், திருமணம், குடும்ப விழாக்களுக்கு ஏற்ற இடம். முன்பதிவுக்கு அழைக்கவும் அல்லது WhatsApp செய்யவும்.",
     roomsTitle: "குன்றக்குடியில் தங்கும் அறைகள் – பிள்ளையார்பட்டி, காரைக்குடி அருகே | ராஜா வலம்புரி",
     roomsDescription:
       "குன்றக்குடி முருகன் கோயில் மற்றும் பிள்ளையார்பட்டி கற்பக விநாயகர் கோயில் அருகே, காரைக்குடியிலிருந்து 7 கி.மீ தொலைவில் வசதியான தங்கும் அறைகள். அறை வகைகள், கட்டணம், செக்-இன் நேரம்.",

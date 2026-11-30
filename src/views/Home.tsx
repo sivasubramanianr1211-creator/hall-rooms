@@ -44,13 +44,31 @@ export default function Home({ lang }: { lang: Locale }) {
   const amenities = facilities
     .filter((f) => f.available)
     .map((f) => ({ "@type": "LocationFeatureSpecification", name: tx(f.name, lang), value: true }));
+  // Ways people type the name; the signboard once read "Valamburi" too.
+  const brandSpellings = [
+    "Raja Valampuri Hall and Rooms",
+    "Rajavalampuri Hall and Rooms",
+    "Rajavalampuri",
+    "Raja Valampuri",
+    "Raja Valamburi",
+  ];
+  // Tells Google the site's name, so results show it instead of "Netlify".
+  const websiteLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
+    name: tx(business.fullName, "en"),
+    alternateName: [tx(business.fullName, "ta"), ...brandSpellings],
+    url: `${siteUrl}/`,
+    publisher: { "@id": `${siteUrl}/#business` },
+  };
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": ["Hotel", "EventVenue"],
     "@id": `${siteUrl}/#business`,
     name: tx(business.fullName, lang),
     // The signboard spells it "Valamburi", so people may search that way too.
-    alternateName: [tx(business.fullName, lang === "en" ? "ta" : "en"), "Raja Valampuri", "Raja Valamburi"],
+    alternateName: [tx(business.fullName, lang === "en" ? "ta" : "en"), ...brandSpellings],
     description: t.seo.homeDescription,
     url: siteUrl + localePath(lang, "/").replace(/^\/$/, "/"),
     inLanguage: lang,
@@ -62,7 +80,9 @@ export default function Home({ lang }: { lang: Locale }) {
     ...(business.email && { email: business.email }),
     address: {
       "@type": "PostalAddress",
-      ...(tx(a.line1, lang) && { streetAddress: tx(a.line1, lang) }),
+      ...(tx(a.line1, lang) && {
+        streetAddress: [tx(a.line1, lang), tx(a.line2, lang)].filter(Boolean).join(", "),
+      }),
       ...(tx(a.city, lang) && { addressLocality: tx(a.city, lang) }),
       addressRegion: tx(a.state, lang),
       ...(a.pin && { postalCode: a.pin }),
@@ -87,13 +107,17 @@ export default function Home({ lang }: { lang: Locale }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd).replace(/</g, "\\u003c") }}
+      />
 
       {/* Text sits low so the signboard in the first photo stays visible above it. */}
       <section className="relative flex min-h-[92vh] items-end overflow-hidden bg-ink-950">
         <HeroSlideshow />
         <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pt-40 pb-16 sm:pb-20">
           <p className="text-sm tracking-[0.25em] text-gold-400 uppercase">
-            {tx(business.tagline, lang)}
+            {tx(business.fullName, lang)}
             {tx(business.address.city, lang) && <> · {tx(business.address.city, lang)}</>}
           </p>
           {/* Tamil words are longer, so the headline is a step smaller. */}

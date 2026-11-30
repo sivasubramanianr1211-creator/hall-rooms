@@ -13,12 +13,12 @@ export const business = {
   established: null as number | null, // year
 
   address: {
-    line1: { en: "", ta: "" } as Text,
-    line2: { en: "", ta: "" } as Text,
+    line1: { en: "No. 1014, Kundrakudi Road", ta: "எண் 1014, குன்றக்குடி சாலை" } as Text,
+    line2: { en: "Kundrakudi–Karaikudi Bypass", ta: "குன்றக்குடி – காரைக்குடி புறவழிச்சாலை" } as Text,
     city: { en: "Kundrakudi", ta: "குன்றக்குடி" } as Text,
     district: { en: "Sivaganga", ta: "சிவகங்கை" } as Text,
     state: { en: "Tamil Nadu", ta: "தமிழ்நாடு" } as Text,
-    pin: "",
+    pin: "630206",
   },
   geo: { lat: 10.1055927, lng: 78.7052155 },
   // Google's cross-platform Maps link: opens the Maps app on phones and a pin
@@ -26,7 +26,10 @@ export const business = {
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=10.1055927%2C78.7052155",
   // t=k: satellite view; z=17: close enough to see the building.
   mapsEmbedUrl: "https://maps.google.com/maps?q=10.1055927,78.7052155&t=k&z=17&output=embed",
-  landmarks: [] as Text[], // e.g. { en: "Opposite the bus stand", ta: "பேருந்து நிலையம் எதிரில்" }
+  landmarks: [
+    { en: "Opposite the nursery", ta: "நர்சரி எதிரில்" },
+    { en: "Near the Bharat Petroleum petrol pump", ta: "பாரத் பெட்ரோலியம் பெட்ரோல் பங்க் அருகில்" },
+  ] as Text[],
   // Road distance from the venue. null = not confirmed yet.
   distances: [
     { place: { en: "Kundrakudi bus stand", ta: "குன்றக்குடி பேருந்து நிலையம்" }, km: 1.4 },
