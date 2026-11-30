@@ -109,11 +109,11 @@ export default function SiteShell({
             <div>
               <p className="font-display text-lg text-gold-300">{fullName}</p>
               {address && <p className="mt-2">{address}</p>}
-              {business.phone && (
-                <a href={telHref(business.phone)} className="mt-2 block hover:text-gold-300">
-                  {business.phone}
+              {business.phones.map((phone) => (
+                <a key={phone} href={telHref(phone)} className="mt-2 block hover:text-gold-300">
+                  {phone}
                 </a>
-              )}
+              ))}
             </div>
             <div className="flex flex-col gap-2">
               {nav.map((item) => (

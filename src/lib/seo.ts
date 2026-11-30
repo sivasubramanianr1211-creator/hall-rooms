@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { business } from "@/content/business";
 import { localePath, tx, type Locale } from "./i18n";
 
-// The live address of the site, used for canonical links, the sitemap and
-// social previews. Set NEXT_PUBLIC_SITE_URL in Netlify when you move to your
-// own domain (or rename the Netlify site).
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://raja-valamburi.netlify.app").replace(/\/$/, "");
+// The site's one official address, used for canonical links, the sitemap and
+// social previews, so Google lists rajavalampuri.com rather than the Netlify
+// address. NEXT_PUBLIC_SITE_URL overrides it if the domain ever changes.
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rajavalampuri.com").replace(/\/$/, "");
 
 export const shareImage = { url: "/images/exterior.jpg", width: 1447, height: 1087 };
 

@@ -22,6 +22,15 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
 
+# rajavalampuri.com is the official address: send the old Netlify address
+# there permanently so Google moves its listing. Deploy previews use other
+# *.netlify.app hostnames and are not affected.
+[[redirects]]
+  from = "https://raja-valamburi.netlify.app/*"
+  to = "https://rajavalampuri.com/:splat"
+  status = 301
+  force = true
+
 # The site is one page now. Old page addresses (already shared or indexed)
 # go to the matching section of the home page.
 

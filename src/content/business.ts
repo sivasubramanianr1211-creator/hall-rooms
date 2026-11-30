@@ -37,9 +37,9 @@ export const business = {
     { place: { en: "Nearest airport", ta: "அருகிலுள்ள விமான நிலையம்" }, km: null },
   ] as { place: Text; km: number | null }[],
 
-  phone: "", // e.g. "+91 98765 43210"
+  phones: ["+91 70103 06600", "+91 73959 79191"], // first one is the main number
   whatsapp: "", // digits with country code, e.g. "919876543210"
-  email: "",
+  email: "rajavalampuri210@gmail.com",
   contacts: [] as { name: Text; role: Text; phone: string }[], // booking / enquiry people
 
   gstin: "",

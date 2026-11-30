@@ -56,7 +56,9 @@ export default function Home({ lang }: { lang: Locale }) {
     inLanguage: lang,
     logo: `${siteUrl}/brand/logo-icon-1024.png`,
     image: [`${siteUrl}/images/exterior.jpg`, `${siteUrl}/images/building.jpg`, `${siteUrl}/images/room-1.jpg`],
-    ...(business.phone && { telephone: business.phone }),
+    ...(business.phones.length > 0 && {
+      telephone: business.phones.length === 1 ? business.phones[0] : business.phones,
+    }),
     ...(business.email && { email: business.email }),
     address: {
       "@type": "PostalAddress",
