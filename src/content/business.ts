@@ -20,12 +20,15 @@ export const business = {
     state: { en: "Tamil Nadu", ta: "தமிழ்நாடு" } as Text,
     pin: "630206",
   },
-  geo: { lat: 10.1055927, lng: 78.7052155 },
-  // Google's cross-platform Maps link: opens the Maps app on phones and a pin
-  // in the browser on desktop. (Copied browser links can fail in the app.)
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=10.1055927%2C78.7052155",
-  // t=k: satellite view; z=17: close enough to see the building.
-  mapsEmbedUrl: "https://maps.google.com/maps?q=10.1055927,78.7052155&t=k&z=17&output=embed",
+  // Pin of the Google Business Profile listing.
+  geo: { lat: 10.1057013, lng: 78.7051439 },
+  // Google Maps "Share" link for the listing: opens it (name, reviews,
+  // directions) in the Maps app on phones and in the browser on desktop.
+  mapsUrl: "https://maps.app.goo.gl/kYaEKtKDanvyS6Jv6",
+  // Same listing as Google's "Embed a map" builds it: the !1s… id pins the
+  // business card, !5e1 is satellite view.
+  mapsEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500!2d78.7051439!3d10.1057013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0061e17c9e9207%3A0x866c7140073e9a67!2sRaja%20Valampuri%20Hall%20%26%20Rooms!5e1!3m2!1sen!2sin!4v1764500000000!5m2!1sen!2sin",
   landmarks: [
     { en: "Opposite the nursery", ta: "நர்சரி எதிரில்" },
     { en: "Near the Bharat Petroleum petrol pump", ta: "பாரத் பெட்ரோலியம் பெட்ரோல் பங்க் அருகில்" },
@@ -53,8 +56,8 @@ export const business = {
     instagram: "",
     youtube: "",
   },
-  googleBusinessUrl: "",
-  googleReviewsUrl: "", // link that opens "Write a review"
+  googleBusinessUrl: "https://maps.app.goo.gl/kYaEKtKDanvyS6Jv6",
+  googleReviewsUrl: "https://maps.app.goo.gl/kYaEKtKDanvyS6Jv6", // listing, where guests read and write reviews
 };
 
 export function fullAddress(lang: Locale) {
