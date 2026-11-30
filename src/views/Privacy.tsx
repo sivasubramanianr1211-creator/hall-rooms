@@ -9,7 +9,7 @@ import { gaId } from "@/lib/site";
 
 export function privacyMetadata(lang: Locale): Metadata {
   const d = dict(lang);
-  return pageMetadata(lang, "/privacy", `${d.privacy.metaTitle} | ${d.seo.suffix}`, undefined);
+  return pageMetadata(lang, "/privacy", `${d.privacy.metaTitle} | ${d.seo.suffix}`, d.privacy.metaDescription);
 }
 
 export default function Privacy({ lang }: { lang: Locale }) {

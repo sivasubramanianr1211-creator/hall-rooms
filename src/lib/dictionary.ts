@@ -200,6 +200,8 @@ const en = {
   },
   privacy: {
     metaTitle: "Privacy notice",
+    metaDescription:
+      "How Raja Valampuri Hall & Rooms, Kundrakudi, handles visitor data on this website: what is collected, why, and how to contact us.",
     title: "Privacy notice",
     updated: "Last updated: 30 October 2026",
     whoTitle: "Who we are",
@@ -423,6 +425,8 @@ const ta: Dictionary = {
   },
   privacy: {
     metaTitle: "தனியுரிமை அறிவிப்பு",
+    metaDescription:
+      "ராஜா வலம்புரி மண்டபம் & அறைகள், குன்றக்குடி — இந்த இணையதளத்தில் பார்வையாளர் தரவு எவ்வாறு கையாளப்படுகிறது: என்ன சேகரிக்கப்படுகிறது, ஏன், எங்களை எப்படித் தொடர்புகொள்வது.",
     title: "தனியுரிமை அறிவிப்பு",
     updated: "கடைசியாகப் புதுப்பிக்கப்பட்டது: 30 அக்டோபர் 2026",
     whoTitle: "நாங்கள் யார்",
