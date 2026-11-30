@@ -52,8 +52,10 @@ export const about = {
   ownerPhoto: "",
 };
 
-// Real reviews only, and only with the person's consent to publish their name.
-// Shown as written, in whichever language the guest used.
+// Real reviews only. Google reviews are public and shown under the reviewer's
+// Google name; for reviews sent to you directly, ask before publishing a name.
+// Shown as written, in whichever language the guest used. rating: null hides
+// the stars (add them once confirmed from Google).
 export const testimonials: {
   name: string;
   event: string; // e.g. "Wedding, March 2026"
@@ -61,4 +63,45 @@ export const testimonials: {
   rating: number | null; // 1–5
   source: "Google" | "Direct";
   consent: boolean;
-}[] = [];
+}[] = [
+  {
+    name: "Sowndharya",
+    event: "",
+    text: "Wonderful experience! The location is beautiful, surrounded by nature, and conveniently situated near the main road. The staff are very helpful, friendly, and caring, with excellent hospitality and a quick response to our needs.",
+    rating: null,
+    source: "Google",
+    consent: true,
+  },
+  {
+    name: "Rishan Pandi",
+    event: "",
+    text: "Peaceful vintage vibes, comfortable stay, and great value for money. Truly worth it!",
+    rating: null,
+    source: "Google",
+    consent: true,
+  },
+  {
+    name: "Sabarish",
+    event: "",
+    text: "Nice place, good facilities and a comfortable stay... Highly recommended!",
+    rating: null,
+    source: "Google",
+    consent: true,
+  },
+  {
+    name: "Muthukumaran Krishalini",
+    event: "",
+    text: "Wonderful experience to stay here.",
+    rating: null,
+    source: "Google",
+    consent: true,
+  },
+  {
+    name: "Subhananth Ananth",
+    event: "",
+    text: "Good comfort and management.",
+    rating: null,
+    source: "Google",
+    consent: true,
+  },
+];
